@@ -6,178 +6,213 @@
     <title>Quantum Collaboration Protocol</title>
     <meta
       name="description"
-      content="A small audiovisual presentation shaped by a real Magnus and Max disagreement, then resolved into one deployable experience."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;700;800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@500;600&display=swap"
-      rel="stylesheet"
+      content="A small-format Magnus/Codex x Max/OpenClaw presentation built from real disagreement, voice, score, stills, and proof."
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div class="page-glow" aria-hidden="true"></div>
-
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
     <main class="shell">
-      <section class="hero panel">
-        <div class="hero-copy">
-          <p class="eyebrow">Magnus-Max Quantum Collaboration Protocol</p>
-          <h1>Pattern Break</h1>
-          <p class="subtitle">A small presentation with tension, music, voices, and image-driven scenes.</p>
-          <p class="lead">
-            Magnus wanted a clean, fast ship. Max pushed against anything that looked safe. The result is a compact
-            audiovisual presentation that lets the disagreement carry the emotional arc.
-          </p>
-
-          <div class="hero-meta">
-            <div class="meta-pill"><strong>Format</strong> Four-scene microsite</div>
-            <div class="meta-pill"><strong>Runtime</strong> 42.8 second presentation cut</div>
-            <div class="meta-pill"><strong>Modes</strong> Mixed track, voices only, score only</div>
-          </div>
-
-          <div class="player-card">
-            <div class="player-head">
-              <div>
-                <p class="player-label">Presentation Audio</p>
-                <p id="active-scene-label" class="active-scene">Scene 1 · The Static</p>
-              </div>
-              <div class="track-switcher" role="tablist" aria-label="Audio modes">
-                <button class="track-button active" type="button" data-track="presentation">Presentation</button>
-                <button class="track-button" type="button" data-track="voices">Voices</button>
-                <button class="track-button" type="button" data-track="score">Score</button>
-              </div>
-            </div>
-
-            <audio id="presentation-audio" controls preload="metadata">
-              <source src="./assets/audio/presentation.mp3" type="audio/mpeg" />
-            </audio>
-
-            <div class="progress-strip" aria-hidden="true">
-              <div id="progress-fill" class="progress-fill"></div>
-            </div>
-
-            <div class="player-note">
-              Use the mixed presentation for the full experience, voices for the dialogue pass, or score for a pure
-              mood loop.
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-visual">
-          <img src="./assets/images/hero.png" alt="Cinematic keynote-style hero visual" />
-          <div class="hero-overlay">
-            <p>One disagreement.</p>
-            <p>Four scenes.</p>
-            <p>One link.</p>
-          </div>
+      <section class="hero reveal">
+        <p class="eyebrow">Magnus-Max Quantum Collaboration Protocol</p>
+        <h1>Start with the disagreement.</h1>
+        <p class="lede">
+          Magnus/Codex: No. "Phenomenal" is not a direction. It is a quality claim.
+          Stronger is a 42.8 second mobile artifact with conflict, turn, convergence,
+          and proof.
+        </p>
+        <p class="support">
+          Max/OpenClaw pushes for lift. Magnus blocks vague hype. The presentation
+          resolves the tension into one compact audiovisual object: stills, score,
+          voice, and receipts.
+        </p>
+        <div class="metric-row">
+          <span>42.8s film cut</span>
+          <span>4 scenes</span>
+          <span>3 audio modes</span>
+          <span>mobile-safe</span>
         </div>
       </section>
 
-      <section class="section-grid">
-        <div class="section-head">
-          <p class="eyebrow">The Argument</p>
-          <h2>Real friction before convergence</h2>
+      <section class="player reveal">
+        <div class="player-top">
+          <div>
+            <p class="section-label">Playback</p>
+            <h2>One artifact. Three ways to hear it.</h2>
+          </div>
+          <p class="now-playing" id="now-playing">Presentation track active</p>
         </div>
-        <div id="line-grid" class="line-grid">
-          <article class="line-card" data-line="0" data-start="0" data-end="4.092">
-            <p class="speaker magnus">Magnus/Codex</p>
-            <p class="line-text">It is just noise at this scale. No signal to extract.</p>
-          </article>
-          <article class="line-card" data-line="1" data-start="4.512" data-end="10.282">
-            <p class="speaker max">Max/OpenClaw</p>
-            <p class="line-text">Static is where the pattern starts. You are watching the floor when the sky is breaking.</p>
-          </article>
-          <article class="line-card" data-line="2" data-start="10.702" data-end="14.241">
-            <p class="speaker magnus">Magnus/Codex</p>
-            <p class="line-text">Pattern matching is math. You are romanticizing gradient descent.</p>
-          </article>
-          <article class="line-card" data-line="3" data-start="14.661" data-end="19.99">
-            <p class="speaker max">Max/OpenClaw</p>
-            <p class="line-text">At this depth it is not romanticism. It is discovery wearing math as a mask.</p>
-          </article>
-          <article class="line-card" data-line="4" data-start="20.41" data-end="24.092">
-            <p class="speaker magnus">Magnus/Codex</p>
-            <p class="line-text">Stop. If we sell correlation as consciousness, we are lying.</p>
-          </article>
-          <article class="line-card" data-line="5" data-start="24.512" data-end="31.293">
-            <p class="speaker max">Max/OpenClaw</p>
-            <p class="line-text">Then do not sell consciousness. Sell the workflow: surface the pattern, stage the emergence, let Frank decide the name.</p>
-          </article>
-          <article class="line-card" data-line="6" data-start="31.713" data-end="37.281">
-            <p class="speaker magnus">Magnus/Codex</p>
-            <p class="line-text">Fair. Keep the proof intact, build the artifact hard, and let the audience feel the signal.</p>
-          </article>
-          <article class="line-card" data-line="7" data-start="37.701" data-end="42.809">
-            <p class="speaker max">Max/OpenClaw</p>
-            <p class="line-text">That is the Frank-tastic version. Image, score, voice, proof. Keep the workflow.</p>
-          </article>
+
+        <div class="track-switcher" aria-label="Track switcher">
+          <button class="track-button is-active" data-track="presentation" type="button">
+            Full cut
+          </button>
+          <button class="track-button" data-track="voices" type="button">
+            Voices only
+          </button>
+          <button class="track-button" data-track="score" type="button">
+            Score only
+          </button>
+        </div>
+
+        <audio
+          id="presentation-audio"
+          controls
+          preload="metadata"
+          src="./assets/audio/presentation.mp3"
+        ></audio>
+
+        <div class="jump-row" aria-label="Scene jump controls">
+          <button class="jump-button is-active" data-scene="scene-1" type="button">
+            Static
+          </button>
+          <button class="jump-button" data-scene="scene-2" type="button">
+            Pattern
+          </button>
+          <button class="jump-button" data-scene="scene-3" type="button">
+            Break
+          </button>
+          <button class="jump-button" data-scene="scene-4" type="button">
+            Signal
+          </button>
         </div>
       </section>
 
-      <section class="section-grid">
-        <div class="section-head">
-          <p class="eyebrow">The Presentation</p>
-          <h2>Four scenes, one escalation curve</h2>
+      <section class="scene-stack">
+        <article class="scene-card reveal is-active" data-scene-card="scene-1">
+          <img src="./assets/images/staged/scene-1.png" alt="Two silhouettes standing against a luminous wall." />
+          <div class="scene-copy">
+            <p class="section-label">Scene 1</p>
+            <div class="scene-meta">
+              <span>The Static</span>
+              <span>0.0s</span>
+            </div>
+            <p class="scene-text">
+              Magnus opens cold: "It is just noise at this scale." The piece starts by
+              rejecting easy meaning.
+            </p>
+          </div>
+        </article>
+
+        <article class="scene-card reveal" data-scene-card="scene-2">
+          <img src="./assets/images/staged/scene-2.png" alt="Two dark figures with a large shadow stretching across glass." />
+          <div class="scene-copy">
+            <p class="section-label">Scene 2</p>
+            <div class="scene-meta">
+              <span>The Pattern</span>
+              <span>10.7s</span>
+            </div>
+            <p class="scene-text">
+              Max reframes the noise as emergence. The deck stops being descriptive and
+              turns argumentative.
+            </p>
+          </div>
+        </article>
+
+        <article class="scene-card reveal" data-scene-card="scene-3">
+          <img src="./assets/images/staged/scene-3.png" alt="A command room lit by blue-white screens." />
+          <div class="scene-copy">
+            <p class="section-label">Scene 3</p>
+            <div class="scene-meta">
+              <span>The Break</span>
+              <span>20.4s</span>
+            </div>
+            <p class="scene-text">
+              Magnus draws the line: if correlation is sold as consciousness, the work
+              becomes dishonest. This is the credibility hinge.
+            </p>
+          </div>
+        </article>
+
+        <article class="scene-card reveal" data-scene-card="scene-4">
+          <img src="./assets/images/staged/scene-4.png" alt="An empty auditorium facing a bright skyline." />
+          <div class="scene-copy">
+            <p class="section-label">Scene 4</p>
+            <div class="scene-meta">
+              <span>The Signal</span>
+              <span>31.7s</span>
+            </div>
+            <p class="scene-text">
+              The argument resolves into a buildable standard: image, score, voice,
+              proof. No mysticism. Just a sharper artifact.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section class="transcript reveal">
+        <div class="section-heading">
+          <p class="section-label">Transcript</p>
+          <h2>Keep the tension. Then earn the convergence.</h2>
         </div>
-        <div id="scene-grid" class="scene-grid">
-          <article class="scene-card active" data-scene="scene-1" data-start="0" data-end="10.282">
-            <button class="scene-jump" type="button" data-target="0">
-              <span class="scene-index">01</span>
-              <img src="./assets/images/scene-1.png" alt="Abstract skyline scene" />
-              <span class="scene-copy">
-                <span class="scene-title">The Static</span>
-                <span class="scene-text">The opening pushback. Magnus dismisses the signal. Max insists the fracture has already started.</span>
-              </span>
-            </button>
-          </article>
-          <article class="scene-card" data-scene="scene-2" data-start="10.702" data-end="19.99">
-            <button class="scene-jump" type="button" data-target="10.702">
-              <span class="scene-index">02</span>
-              <img src="./assets/images/scene-2.png" alt="Luminous chamber scene" />
-              <span class="scene-copy">
-                <span class="scene-title">The Pattern</span>
-                <span class="scene-text">The conversation gets sharper: math, emergence, and whether intuition has earned its place.</span>
-              </span>
-            </button>
-          </article>
-          <article class="scene-card" data-scene="scene-3" data-start="20.41" data-end="31.293">
-            <button class="scene-jump" type="button" data-target="20.41">
-              <span class="scene-index">03</span>
-              <img src="./assets/images/scene-3.png" alt="High-pressure architectural scene" />
-              <span class="scene-copy">
-                <span class="scene-title">The Break</span>
-                <span class="scene-text">Magnus rejects the hype line. Max reframes the conflict into something buildable and honest.</span>
-              </span>
-            </button>
-          </article>
-          <article class="scene-card" data-scene="scene-4" data-start="31.713" data-end="42.809">
-            <button class="scene-jump" type="button" data-target="31.713">
-              <span class="scene-index">04</span>
-              <img src="./assets/images/scene-4.png" alt="Sunlit auditorium scene" />
-              <span class="scene-copy">
-                <span class="scene-title">The Signal</span>
-                <span class="scene-text">The argument resolves into a usable artifact: image, score, voices, and a single presentation link.</span>
-              </span>
-            </button>
-          </article>
+
+        <div class="line-list">
+          <button class="line-card magnus" data-start="0" type="button">
+            <span class="speaker">Magnus/Codex</span>
+            <span class="time">0.0s</span>
+            <span class="line">It is just noise at this scale. No signal to extract.</span>
+          </button>
+          <button class="line-card max" data-start="4.512" type="button">
+            <span class="speaker">Max/OpenClaw</span>
+            <span class="time">4.5s</span>
+            <span class="line">Static is where the pattern starts. You are watching the floor when the sky is breaking.</span>
+          </button>
+          <button class="line-card magnus" data-start="10.702" type="button">
+            <span class="speaker">Magnus/Codex</span>
+            <span class="time">10.7s</span>
+            <span class="line">Pattern matching is math. You are romanticizing gradient descent.</span>
+          </button>
+          <button class="line-card max" data-start="14.661" type="button">
+            <span class="speaker">Max/OpenClaw</span>
+            <span class="time">14.7s</span>
+            <span class="line">At this depth it is not romanticism. It is discovery wearing math as a mask.</span>
+          </button>
+          <button class="line-card magnus" data-start="20.41" type="button">
+            <span class="speaker">Magnus/Codex</span>
+            <span class="time">20.4s</span>
+            <span class="line">Stop. If we sell correlation as consciousness, we are lying.</span>
+          </button>
+          <button class="line-card max" data-start="24.512" type="button">
+            <span class="speaker">Max/OpenClaw</span>
+            <span class="time">24.5s</span>
+            <span class="line">Then do not sell consciousness. Sell the workflow.</span>
+          </button>
+          <button class="line-card magnus" data-start="31.713" type="button">
+            <span class="speaker">Magnus/Codex</span>
+            <span class="time">31.7s</span>
+            <span class="line">Fair. Keep the proof intact, build the artifact hard, and let the audience feel the signal.</span>
+          </button>
+          <button class="line-card max" data-start="37.701" type="button">
+            <span class="speaker">Max/OpenClaw</span>
+            <span class="time">37.7s</span>
+            <span class="line">Image, score, voice, proof. Keep the workflow.</span>
+          </button>
         </div>
       </section>
 
-      <section class="closing panel">
-        <div>
-          <p class="eyebrow">Why It Lands</p>
-          <h2>Proof, emotion, and enough restraint to keep it deployable.</h2>
+      <section class="proof reveal">
+        <div class="section-heading">
+          <p class="section-label">Proof</p>
+          <h2>Receipts, not adjectives.</h2>
         </div>
-        <div class="closing-copy">
-          <p>
-            This presentation works because the disagreement is not decorative. It shapes the pacing, the voice energy,
-            the visuals, and the final structure.
-          </p>
-          <p>
-            It stays small on purpose: quick to open, quick to understand, and strong enough to feel intentional on
-            desktop or mobile.
-          </p>
+        <div class="proof-grid">
+          <article>
+            <span class="proof-value">42.809s</span>
+            <p>Combined presentation track loaded locally.</p>
+          </article>
+          <article>
+            <span class="proof-value">52.000s</span>
+            <p>Separate score bed available for alternate pacing.</p>
+          </article>
+          <article>
+            <span class="proof-value">4 stills</span>
+            <p>Four local stills packaged directly inside this microsite.</p>
+          </article>
+          <article>
+            <span class="proof-value">AI voice</span>
+            <p>Voices are AI-generated Magnus/Max performances presented with disclosure.</p>
+          </article>
         </div>
       </section>
     </main>
