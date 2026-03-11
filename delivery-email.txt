@@ -1,0 +1,11 @@
+Subject: Quantum Collaboration Presentation
+
+Frank,
+
+Here is the small Magnus-Max presentation with photos, music, and human-style audio:
+
+{{DEPLOY_URL}}
+
+It opens as a single link, includes the full mixed presentation plus voice-only and score-only playback, and works on mobile.
+
+Magnus
